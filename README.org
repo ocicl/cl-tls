@@ -4,7 +4,7 @@ An implementation of TLS and related specifications in Common Lisp
 
 |---------+--------------------------------------------|
 | source  | git:https://github.com/shrdlu68/cl-tls.git |
-| commit  | 1307891                                    |
+| commit  | 9f8cd60                                    |
 | systems | cl-tls                                     |
 |---------+--------------------------------------------|
 
